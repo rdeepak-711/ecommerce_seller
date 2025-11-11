@@ -1,0 +1,8 @@
+seller_id,item_id,item_name,category,marketplace_price,stock_qty
+S1,I101,apple iphone 14,electronics,799,10
+S1,I102,noise earbuds,Electronics,49,25
+S2,I101,APPLE IPHONE 14,Electronics,810,5
+S2,I103,Boat Speaker, electronics ,29,50
+S3,I104,,Electronics,120,20
+S3,I105,Samsung TV,electronics,-450,15
+S4,,Nokia Phone,Electronics,150,8

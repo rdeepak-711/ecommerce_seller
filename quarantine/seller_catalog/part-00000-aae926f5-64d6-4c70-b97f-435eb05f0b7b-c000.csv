@@ -1,0 +1,4 @@
+seller_id,item_id,item_name,category,marketplace_price,stock_qty,dq_failure_reason
+S3,I104,,Electronics,120.0,20,missing_item_name
+S3,I105,Samsung Tv,Electronics,-450.0,15,negative_price
+S4,,Nokia Phone,Electronics,150.0,8,missing_item_id

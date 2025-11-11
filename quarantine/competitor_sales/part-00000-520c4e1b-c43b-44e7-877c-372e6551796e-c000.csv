@@ -1,0 +1,2 @@
+item_id,units_sold,revenue,marketplace_price,seller_id,sale_date,dq_failure_reason
+,200,8000.0,99,C5,2025-01-10,missing_item_id

@@ -1,0 +1,20 @@
+seller_catalog:
+  input_path: "/home/jovyan/work/raw_data/seller_catalog.csv"
+  hudi_output_path: "/home/jovyan/work/silver/seller_catalog_hudi/"
+  quarantine_path: "/home/jovyan/work/quarantine/seller_catalog/"
+
+company_sales:
+  input_path: "/home/jovyan/work/raw_data/company_sales.csv"
+  hudi_output_path: "/home/jovyan/work/silver/company_sales_hudi/"
+  quarantine_path: "/home/jovyan/work/quarantine/company_sales/"
+
+competitor_sales:
+  input_path: "/home/jovyan/work/raw_data/competitor_sales.csv"
+  hudi_output_path: "/home/jovyan/work/silver/competitor_sales_hudi/"
+  quarantine_path: "/home/jovyan/work/quarantine/competitor_sales/"
+
+recommendation:
+  seller_catalog_hudi: "/home/jovyan/work/silver/seller_catalog_hudi/"
+  company_sales_hudi: "/home/jovyan/work/silver/company_sales_hudi/"
+  competitor_sales_hudi: "/home/jovyan/work/silver/competitor_sales_hudi/"
+  output_csv: "/home/jovyan/work/gold/recommendations_csv/"

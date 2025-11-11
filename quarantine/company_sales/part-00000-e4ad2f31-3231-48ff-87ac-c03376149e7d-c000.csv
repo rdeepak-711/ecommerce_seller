@@ -1,0 +1,2 @@
+item_id,units_sold,revenue,sale_date,dq_failure_reason
+I106,-10,2000.0,2025-01-18,negative_units_sold
